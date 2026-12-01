@@ -85,31 +85,77 @@ h2 {
 .buttons {
   display: flex;
   flex-direction: column;
+  gap: 12px;
 }
 
 .category {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 5px;
-  border-bottom: 1px solid #414c40;
+  padding: 15px 16px;
+  border: 1px solid;
   font-size: 14px;
+  transition: 0.2s;
 }
 
 .category button {
   background-color: transparent;
-  border: 1px solid #a58c5d;
-  color: #d8c69f;
-  padding: 9px 16px;
+  padding: 8px 14px;
   font-family: 'DM Sans', sans-serif;
   font-size: 12px;
   cursor: pointer;
   transition: 0.2s;
 }
 
-.category button:hover {
-  background-color: #a58c5d;
-  color: #1c241e;
+/* Fiction - Burgundy */
+.fiction-category {
+  background-color: #302326;
+  border-color: #70434a;
+  color: #e2b9bd;
+}
+
+.fiction-category button {
+  border: 1px solid #98616a;
+  color: #e2b9bd;
+}
+
+.fiction-category button:hover {
+  background-color: #70434a;
+  color: #f5e9e6;
+}
+
+/* Nonfiction - Muted blue */
+.nonfiction-category {
+  background-color: #242b35;
+  border-color: #4c627c;
+  color: #b9cce0;
+}
+
+.nonfiction-category button {
+  border: 1px solid #607b99;
+  color: #b9cce0;
+}
+
+.nonfiction-category button:hover {
+  background-color: #4c627c;
+  color: #edf2f7;
+}
+
+/* Other - Forest green */
+.other-category {
+  background-color: #253027;
+  border-color: #526b50;
+  color: #c1d1b6;
+}
+
+.other-category button {
+  border: 1px solid #71866a;
+  color: #c1d1b6;
+}
+
+.other-category button:hover {
+  background-color: #526b50;
+  color: #edf2e9;
 }
 
 /* Statistics */
