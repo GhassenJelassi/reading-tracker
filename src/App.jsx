@@ -68,11 +68,7 @@ function App() {
     <div className="page">
       <main className="container">
         <header className="header">
-          <p className="eyebrow">THE READING ROOM · EST. 2026</p>
-          <h1>My Reading Journal 📖</h1>
-          <p className="subtitle">
-            A record of books read and stories discovered.
-          </p>
+          <h1>My Reading Tracker 📖</h1>
         </header>
 
         <div className="section-divider">
@@ -142,10 +138,6 @@ function App() {
           <button className="reset" onClick={resetTracker}>
             Reset reading record
           </button>
-
-          <p className="footer-text">
-            A YEAR OF READING, ONE PAGE AT A TIME
-          </p>
         </footer>
       </main>
     </div>
